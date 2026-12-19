@@ -1,0 +1,12 @@
+{
+  "name": "agenteca",
+  "tool": "qoder",
+  "skills": "skills",
+  "manifests": [
+    ".qoder-plugin/plugin.json"
+  ],
+  "mcp": [
+    ".mcp.json",
+    "url"
+  ]
+}
